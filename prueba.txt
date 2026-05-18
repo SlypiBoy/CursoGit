@@ -9,3 +9,5 @@ me llamo Christian
 la fecha es 2026.
 
 modificamos usuario y contrasña. 
+
+comenzando con git
