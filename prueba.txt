@@ -1,6 +1,6 @@
 hola a todos
 
-hola y adios
+se quito esta linea
 
 espero tengan un excelente dia
 
